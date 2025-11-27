@@ -19,7 +19,7 @@
         <div class="container nav-container">
             <a class="navbar-brand d-flex align-items-center me-auto" href="#">
                 <img src="assets/logo/vm-logo.png" alt="Лого на мотоклуб" width="65" height="65"
-                    class="d-inline-block align-text-top rounded-circle nav-logo">
+                    class="d-inline-block align-text-top rounded-circle nav-logo" loading="lazy">
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
                 aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -35,7 +35,7 @@
                     <li class="nav-item"><a id="nav-news" class="nav-link rounded-pill px-3 py-2 nav-home-link"
                             href="#rally-panels">Новости</a></li>
                     <li class="nav-item"><a id="nav-shop" class="nav-link rounded-pill px-3 py-2 nav-home-link"
-                            href="#shop-preview">Продавница</a></li>
+                            href="catalog.html">Продавница</a></li>
                     <li class="nav-item"><a id="nav-events" class="nav-link rounded-pill px-3 py-2 nav-home-link"
                             href="#events">Настани</a></li>
                     <li class="nav-item"><a id="nav-timeline" class="nav-link rounded-pill px-3 py-2 nav-home-link"
@@ -44,12 +44,10 @@
                             href="#contact">Контакт</a></li>
                 </ul>
                 <div class="d-flex gap-2 ms-lg-3 nav-lang-wrap">
-                    <button id="lang-mk" class="btn btn-light btn-sm nav-lang-btn"
-                        style="padding:0 2px;background:none;border:none;"><img
+                    <button id="lang-mk" class="btn btn-light btn-sm nav-lang-btn"><img
                             src="https://upload.wikimedia.org/wikipedia/commons/7/79/Flag_of_North_Macedonia.svg"
                             alt="MK" class="nav-lang-btn-img"></button>
-                    <button id="lang-en" class="btn btn-light btn-sm nav-lang-btn"
-                        style="padding:0 2px;background:none;border:none;"><img
+                    <button id="lang-en" class="btn btn-light btn-sm nav-lang-btn"><img
                             src="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg" alt="EN"
                             class="nav-lang-btn-img"></button>
                 </div>
@@ -62,8 +60,8 @@
         <div id="hero-bg" class="position-absolute top-0 start-0 w-100 h-100 hero-bg"></div>
         <div class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center hero-content">
             <div class="container ps-0 hero-content-container">
-                <div class="d-flex align-items-center hero-content-flex">
-                    <h1 id="hero-heading" class="fw-bold text-light mb-4 text-start position-relative hero-heading">ВМ
+                <div class="d-flex align-items-center hero-content-flex mt-3 mt-md-0">
+                    <h1 id="hero-heading" class="fw-bold text-light mb-4 text-start position-relative hero-heading mt-5 mt-md-0">ВМ
                         Класик – Страст, Пријателство и Историја на тркала</h1>
                 </div>
             </div>
@@ -90,14 +88,14 @@
                         <div class="row">
                             <div class="team-card col-md-6">
                                 <img src="assets/team/velimir-smilevski.JPG" alt="Велимир Смилевска"
-                                    class="team-img-square">
+                                    class="team-img-square" loading="lazy">
                                 <div class="team-name" id="president-name">Велимир Смилевски</div>
                                 <div class="team-role" id="president">Претседател на ВМ Класик</div>
                                 <button type="button" class="bio-btn-custom mt-2" id="bio-velimir">Биографија</button>
                             </div>
                             <div class="team-card col-md-6">
                                 <img src="assets/team/marko-bozinovski.JPG" alt="Марко Божиновски"
-                                    class="team-img-square">
+                                    class="team-img-square" loading="lazy">
                                 <div class="team-name" id="vice-president-name">Марко Божиновски</div>
                                 <div class="team-role" id="vice-president">Секретар</div>
                             </div>
@@ -111,7 +109,7 @@
     <!-- Rally Interactive Section -->
     <section id="rally-panels" class="container-fluid px-0 pb-5 mb-5">
         <section class="container mb-0 mb-md-4">
-            <div style="position:relative;width:100%;">
+            <div class="rally-panel-header">
                 <!-- Full-width tire tracks SVG overlay behind text -->
                 <!-- <svg style="position:absolute;top:0;left:0;width:100%;height:120px;pointer-events:none;z-index:1;overflow:hidden;"
                     viewBox="0 0 1920 120" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -120,12 +118,12 @@
                     <path d="M0 100 Q480 160 960 100 Q1440 40 1920 100" stroke="#000" stroke-width="8"
                         stroke-linecap="round" stroke-dasharray="18 14" opacity="1" />
                 </svg> -->
-                <div class="row justify-content-start" style="position:relative;z-index:2;">
+                <div class="row justify-content-start rally-panel-content-row">
                     <div class="col-lg-8 col-md-10">
-                        <div class="bg-white rounded-3 shadow-sm p-4 mb-2" style="border-left:6px solid #b9b165;">
-                            <h2 id="rally-title" class="fw-bold mb-3 text-dark" style="font-size:1.5rem;">Рели настани
+                        <div class="bg-white rounded-3 shadow-sm p-4 mb-2 rally-panel-box">
+                            <h2 id="rally-title" class="fw-bold mb-3 text-dark rally-title">Рели настани
                                 2025</h2>
-                            <p id="rally-desc" class="mb-0 text-secondary" style="font-size:1.13rem;line-height:1.7;">Во
+                            <p id="rally-desc" class="mb-0 text-secondary rally-desc">Во
                                 2025 година, ВМ Класик реализираше амбициозна програма која опфати три рели настани со
                                 историски возила (TSD Competition), дел од Државниот шампионат при Националната
                                 федерација.</p>
@@ -140,7 +138,7 @@
                 <div class="col-lg-4 col-md-6">
                     <div class="rally-panel rally-east position-relative overflow-hidden rounded-4 shadow-lg">
                         <div class="rally-panel-bg rally-panel-bg-img-east"></div>
-                        <img src="assets/logo/vm-rally-east-1.png" alt="Рели Исток лого" class="rally-panel-logo" />
+                        <img src="assets/logo/vm-rally-east-1.png" alt="Рели Исток лого" class="rally-panel-logo" loading="lazy" />
                         <div class="rally-panel-content p-4 d-flex flex-column justify-content-end h-100">
                             <h3 id="rally-east" class="fw-bold text-light mb-2">Прво рели – Источна Македонија</h3>
                             <div id="rally-east-desc-1" class="rally-panel-desc text-light mb-3">Првото ВМ Класик Рели
@@ -154,14 +152,13 @@
                     <div class="rally-panel rally-central position-relative overflow-hidden rounded-4 shadow-lg">
                         <div class="rally-panel-bg rally-panel-bg-img-central"></div>
                         <img src="assets/logo/vm-rally-central-2.png" alt="Рели Централно лого"
-                            class="rally-panel-logo" />
+                            class="rally-panel-logo" loading="lazy">
                         <div class="rally-panel-content p-4 d-flex flex-column justify-content-end h-100">
                             <h3 id="rally-central" class="fw-bold text-light mb-2">Второ рели – Централна Македонија
                             </h3>
                             <div id="rally-central-desc-1" class="rally-panel-desc text-light mb-3">Второто рели во јуни
                                 ја опфати централната Македонија.</div>
-                            <a href="rally-central.html"
-                                class="rally-panel-link d-inline-flex align-items-center gap-1"
+                            <a href="rally-central.html" class="rally-panel-link d-inline-flex align-items-center gap-1"
                                 id="gallery-link-central">Види галерија <i class="bi bi-arrow-right"></i></a>
                         </div>
                     </div>
@@ -169,7 +166,7 @@
                 <div class="col-lg-4 col-md-6">
                     <div class="rally-panel rally-west position-relative overflow-hidden rounded-4 shadow-lg">
                         <div class="rally-panel-bg rally-panel-bg-img-west"></div>
-                        <img src="assets/logo/vm-rally-west-3.png" alt="Рели Запад лого" class="rally-panel-logo" />
+                        <img src="assets/logo/vm-rally-west-3.png" alt="Рели Запад лого" class="rally-panel-logo" loading="lazy" />
                         <div class="rally-panel-content p-4 d-flex flex-column justify-content-end h-100">
                             <h3 id="rally-west" class="fw-bold text-light mb-2">Трето рели – Западна Македонија</h3>
                             <div id="rally-west-desc-1" class="rally-panel-desc text-light mb-3">Третото рели, одржано
@@ -197,7 +194,7 @@
             <div class="col-md-3">
                 <div class="card shadow-sm border-0 h-100">
                     <img src="assets/img/VMCR West/551816840_1305324144473308_3849665915348729031_n.jpg"
-                        alt="Клуб маица" class="card-img-top shop-card-img">
+                        alt="Клуб маица" class="card-img-top shop-card-img" loading="lazy">
                     <div class="card-body">
                         <h5 id="shop-shirt" class="card-title fw-bold mb-2">Клуб маица</h5>
                         <p id="shop-shirt-desc-1" class="card-text text-secondary mb-1">Памучна маица со клуб лого,
@@ -208,7 +205,7 @@
             <div class="col-md-3">
                 <div class="card shadow-sm border-0 h-100">
                     <img src="assets/img/VMCR Central/IMG-29cab063a126049ab4ba34e2dc7a69d4-V.jpg" alt="Клуб беџ"
-                        class="card-img-top shop-card-img">
+                        class="card-img-top shop-card-img" loading="lazy">
                     <div class="card-body">
                         <h5 id="shop-badge" class="card-title fw-bold mb-2">Клуб беџ</h5>
                         <p id="shop-badge-desc-1" class="card-text text-secondary mb-1">Метален беџ со уникатен дизајн,
@@ -219,7 +216,7 @@
             <div class="col-md-3">
                 <div class="card shadow-sm border-0 h-100">
                     <img src="assets/img/VMCR East/IMG-2a1401261c796cd9856d09246f1660f9-V.jpg" alt="Клуб налепница"
-                        class="card-img-top shop-card-img">
+                        class="card-img-top shop-card-img" loading="lazy">
                     <div class="card-body">
                         <h5 id="shop-sticker" class="card-title fw-bold mb-2">Клуб налепница</h5>
                         <p id="shop-sticker-desc-1" class="card-text text-secondary mb-1">Водоотпорна налепница со клуб
@@ -231,7 +228,7 @@
         <div class="row mt-4 justify-content-start">
             <div class="text-center">
                 <div class="shop-catalog-hover d-inline-flex align-items-center justify-content-center"
-                    style="gap:8px;">
+                    >
                     <a id="shop-catalog" href="#shop" class="text-decoration-none shop-catalog-link">Види цел
                         каталог</a>
                     <i class="bi bi-arrow-right ms-2 shop-catalog-arrow"></i>
@@ -257,7 +254,7 @@
                         class="event-card border-warning p-4 mb-2 bg-white position-relative animate__animated animate__fadeInUp event-card-warning">
                         <div class="d-flex align-items-center gap-2 mb-2">
                             <i class="bi bi-flag-fill text-warning event-card-icon"></i>
-                            <span class="fw-bold text-dark" style="font-size:1.08rem;">18.04.2026</span>
+                            <span class="fw-bold text-dark event-card-date">18.04.2026</span>
                         </div>
                         <h5 id="event-title-central" class="fw-bold mb-2">VM Classic Rally Централна Македонија</h5>
                         <span class="badge text-warning mb-2" style="background:none;">TSD Competition</span>
@@ -272,7 +269,7 @@
                             <span class="fw-bold text-dark" style="font-size:1.08rem;">20.06.2026</span>
                         </div>
                         <h5 id="event-title-west" class="fw-bold mb-2">VM Classic Rally Западна Македонија</h5>
-                        <span class="badge text-warning mb-2" style="background:none;">TSD Competition</span>
+                        <span class="badge text-warning mb-2 event-card-badge">TSD Competition</span>
                         <p id="event-desc-west" class="mb-0 text-secondary">Дводневен рели настан на територија на
                             Западна Македонија.</p>
                     </div>
@@ -427,25 +424,23 @@
     <div class="modal fade" id="bioModalVelimir" tabindex="-1" aria-labelledby="bioModalVelimirLabel"
         aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered" style="max-width:600px;width:95%;">
-            <div class="modal-content" style="border-radius:4px;">
-                <div class="modal-header" style="border-bottom:none;border-radius:4px 4px 0 0;">
-                    <div style="display:flex;align-items:center;gap:1.2rem;width:100%;">
-                        <div style="display:flex;flex-direction:column;align-items:flex-start;">
+            <div class="modal-content modal-content-custom">
+                <div class="modal-header modal-header-custom">
+                    <div class="modal-img-row">
+                        <div class="modal-img-col">
                             <img src="assets/team/velimir-smilevski.JPG" alt="Велимир Смилевска"
-                                style="width:110px;height:110px;object-fit:cover;border-radius:4px;box-shadow:0 2px 16px rgba(185,177,101,0.13);border:3px solid #fff;margin-top:0.7rem;">
+                                class="modal-img-custom" loading="lazy">
                         </div>
                         <div style="flex:1;">
-                            <h5 class="modal-title" id="bioModalVelimirLabel"
-                                style="margin-bottom:0;font-size:1.25rem;font-weight:700;">Велимир Смилевска</h5>
-                            <span
-                                style="font-size:1.08rem;font-weight:600;color:#b9b165;letter-spacing:0.5px;">Претседател
-                                на ВМ Класик</span>
+                            <h5 class="modal-title" id="bioModalVelimirLabel" class="modal-title modal-title-custom"
+                                id="bioModalVelimirLabel">Велимир Смилевска</h5>
+                            <span class="modal-role-custom">Претседател на ВМ Класик</span>
                         </div>
                     </div>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"
-                        style="position:absolute;top:12px;right:12px;"></button>
+                        class="btn-close btn-close-custom" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
-                <div class="modal-body" style="padding-top:0;">
+                <div class="modal-body modal-body-custom">
                     <p>Велимир Смилевски е роден на 26 октомври 1976 година. Средното образование го завршува во АСУЦ
                         „Боро
                         Петрушевски“, по што го продолжува академското образование на Економскиот факултет при Државниот
@@ -493,7 +488,7 @@
             'hero-section',
             'about',
             'rally-panels',
-            'shop-preview',
+            'catalog',
             'events',
             'timeline',
             'contact'
@@ -550,9 +545,9 @@
     <script>
         // Hero background slider
         const heroImages = [
-            'assets/hero/hero-image-1.jpeg',
-            'assets/hero/hero-image-2.jpeg',
-            'assets/hero/hero-image-3.jpeg'
+            'assets/hero/hero-image-1.webp',
+            'assets/hero/hero-image-2.webp',
+            'assets/hero/hero-image-3.webp'
         ];
         let heroIndex = 0;
         function setHeroBg(idx, direction = 'right') {
@@ -603,6 +598,44 @@
                 nav.classList.remove('scrolled');
             }
         });
+
+        // Highlight timeline title when in view
+        function highlightTimelineTitle() {
+            const timelineSection = document.getElementById('timeline');
+            const timelineTitle = document.getElementById('timeline-title');
+            if (!timelineSection || !timelineTitle) return;
+            const rect = timelineSection.getBoundingClientRect();
+            const inView = rect.top < window.innerHeight * 0.5 && rect.bottom > window.innerHeight * 0.2;
+            if (inView) {
+                timelineTitle.classList.add('active');
+            } else {
+                timelineTitle.classList.remove('active');
+            }
+        }
+        window.addEventListener('scroll', highlightTimelineTitle);
+        window.addEventListener('DOMContentLoaded', highlightTimelineTitle);
+        window.addEventListener('resize', highlightTimelineTitle);
+
+        // Highlight nav-timeline when timeline section is in view, and remove bold from all other navs
+        function highlightTimelineNav() {
+            const timelineSection = document.getElementById('timeline');
+            const navTimeline = document.getElementById('nav-timeline');
+            const navLinks = document.querySelectorAll('.nav-menu-list .nav-link');
+            if (!timelineSection || !navTimeline) return;
+            const rect = timelineSection.getBoundingClientRect();
+            const inView = rect.top < window.innerHeight * 0.5 && rect.bottom > window.innerHeight * 0.2;
+            if (inView) {
+                navLinks.forEach(link => link.classList.remove('fw-bold'));
+                navTimeline.classList.add('active');
+                navTimeline.classList.add('fw-bold');
+            } else {
+                navTimeline.classList.remove('active');
+                navTimeline.classList.remove('fw-bold');
+            }
+        }
+        window.addEventListener('scroll', highlightTimelineNav);
+        window.addEventListener('DOMContentLoaded', highlightTimelineNav);
+        window.addEventListener('resize', highlightTimelineNav);
     </script>
 </body>
 <!-- Footer Section -->
@@ -610,57 +643,69 @@
     <div class="container">
         <div class="container">
             <div class="row align-items-start">
-                <div class="col-md-4 text-start text-md-start mb-3 mb-md-0 d-flex flex-column flex-md-row align-items-center align-items-md-start gap-3">
+                <div
+                    class="col-md-3 text-start text-md-start mb-3 mb-md-0 d-flex flex-column flex-md-row align-items-center align-items-md-start gap-3">
                     <div class="d-flex flex-column align-items-center align-items-md-start justify-content-start w-100">
-                        <img src="assets/logo/vm-logo.png" alt="Лого на мотоклуб" width="90" height="90" class="rounded-circle shadow-sm mb-2" style="background:#fff;padding:4px;">
-                        <span id="footer-club" class="fw-bold" style="font-size:1.18rem;">ВМ Класик Мотоклуб</span>
-                        <span id="footer-location" style="font-size:1rem;">Скопје, Македонија</span>
+                        <img src="assets/logo/vm-logo.png" alt="Лого на мотоклуб" width="90" height="90"
+                            class="rounded-circle shadow-sm mb-2 logo-footer" loading="lazy">
+                        <span id="footer-club" class="fw-bold club-footer">ВМ Класик Мотоклуб</span>
+                        <span id="footer-location" class="location-footer">Скопје, Македонија</span>
                     </div>
                 </div>
-                <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
                     <div class="footer-contact-box p-3 rounded-3">
-                        <div id="footer-contact-title" class="fw-bold text-light text-center mb-4" style="font-size:1.08rem;letter-spacing:0.5px;">Контактирај не</div>
-                        <div class="d-flex flex-column flex-md-row justify-content-between gap-2 align-items-center aling-items-md-start">
+                        <div id="footer-contact-title"
+                            class="fw-bold text-light text-center text-md-start mb-4 contact-title-footer">Контактирај
+                            не</div>
+                        <div
+                            class="d-flex flex-column flex-md-row justify-content-between gap-2 align-items-center aling-items-md-start">
                             <div>
-                            <a href="tel:+38975231689" class="fw-bold text-light footer-phone" style="font-size:1.05rem;text-decoration:none;">+389 75 231 689</a>
-                                <div id="footer-contact-name-velimir" class="text-light" style="font-size:0.98rem;">Велимир Смилевски</div></div>
+                                <div id="footer-contact-name-velimir" class="text-light contact-name-footer">Велимир
+                                    Смилевски</div>
+                                <a href="tel:+38975231689"
+                                    class="fw-bold text-light footer-phone phone-footer text-decoration-none">+389 75
+                                    231 689</a>
+                            </div>
                             <div>
-                            <a href="tel:+38978359832" class="fw-bold text-light footer-phone mt-2" style="font-size:1.05rem;text-decoration:none;">+389 78 359 832</a>
-                                <div id="footer-contact-name-marko" class="text-light" style="font-size:0.98rem;">Марко Божиновски</div></div>
+                                <div id="footer-contact-name-marko" class="text-light contact-name-footer">Марко
+                                    Божиновски</div>
+                                <a href="tel:+38978359832"
+                                    class="fw-bold text-light footer-phone mt-2 phone-footer text-decoration-none">+389
+                                    78 359 832</a>
+                            </div>
+                            <div>
+                                <div id="footer-email-label" class="text-light contact-name-footer">Меил</div>
+                                <a href="mailto:vmclassic7@gmail.com" class="fw-bold text-light footer-phone mt-2 phone-footer text-decoration-none">vmclassic7@gmail.com</a>
+                            </div>
+
                         </div>
                     </div>
                 </div>
-                <div class="col-md-4 text-center text-md-end">
+                <div class="col-md-3 text-center text-md-end">
                     <div class="footer-contact-box p-3 rounded-3">
-                            <div id="footer-social-title" class="fw-bold text-light mb-4" style="font-size:1.08rem;letter-spacing:0.5px;">Социјални медиуми</div>
-                        <a id="footer-facebook" href="https://www.facebook.com/share/1HQr12a35V/?mibextid=wwXIfr" target="_blank" class="text-light me-3 footer-social"
-                        title="Facebook"><i class="bi bi-facebook" style="font-size:1.4rem;"></i></a>
-                    <!-- <a id="footer-instagram" href="https://www.instagram.com/" target="_blank" class="text-light me-3 footer-social"
+                        <div id="footer-social-title" class="fw-bold text-light mb-4 social-title-footer">Социјални
+                            медиуми</div>
+                        <a id="footer-facebook" href="https://www.facebook.com/share/1HQr12a35V/?mibextid=wwXIfr"
+                            target="_blank" class="text-light me-3 footer-social" title="Facebook"
+                            class="text-light me-3 footer-social social-link-footer"><i class="bi bi-facebook"
+                                style="font-size:1.4rem;"></i></a>
+                        <!-- <a id="footer-instagram" href="https://www.instagram.com/" target="_blank" class="text-light me-3 footer-social"
                         title="Instagram"><i class="bi bi-instagram" style="font-size:1.4rem;"></i></a> -->
-                    <a id="footer-tiktok" href="https://www.tiktok.com/@vm.classic?_r=1&_t=ZM-91kLKuyb8Bg" target="_blank" class="text-light me-3 footer-social" title="TikTok">
-                        <i class="bi bi-tiktok" style="font-size:1.4rem;"></i></a>
-                    <a id="footer-email" href="mailto:vmclassic7@gmail.com" class="text-light footer-social" title="Email"><i
-                            class="bi bi-envelope-fill" style="font-size:1.4rem;"></i></a>
+                        <a id="footer-tiktok" href="https://www.tiktok.com/@vm.classic?_r=1&_t=ZM-91kLKuyb8Bg"
+                            target="_blank" class="text-light footer-social social-link-footer" title="TikTok">
+                            <i class="bi bi-tiktok" style="font-size:1.4rem;"></i></a>
                     </div>
-                    <style>
-                        .footer-phone:hover {
-                            color: #b9b165 !important;
-                            text-decoration:underline;
-                        }
-                        .footer-social:hover i {
-                            color: #b9b165 !important;
-                            transition: color 0.2s;
-                        }
-                    </style>
-                    </div>
-                    
-                </div>
-            </div>
-            <hr class="border-light my-3">
-            <div class="row">
-                <div class="col text-center">
-                    <small id="footer-copyright" class="text-secondary">&copy; 2025 ВМ Класик Мотоклуб. Сите права се
-                        задржани.</small>
                 </div>
             </div>
         </div>
+        <hr class="border-light my-3">
+        <div class="row">
+            <div class="col text-center">
+                <small id="footer-copyright" class="text-secondary">&copy; 2025 ВМ Класик Мотоклуб. Сите права се
+                    задржани.</small>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</html>

@@ -25,7 +25,7 @@
     }
 }
 #events {
-    background-image: url('assets/hero/hero-image-4.jpeg');
+    background-image: url('assets/hero/hero-image-4.webp');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -188,6 +188,11 @@
         margin-right: auto;
         display: block;
     }
+
+    .nav-container{
+        padding-bottom: 0!important;
+        margin-bottom: 0.2rem!important;
+    }
 }
 
 /* === Extracted from inline styles in index.html === */
@@ -223,15 +228,15 @@
 }
 
 .rally-panel-bg-img-east {
-    background-image: url('assets/img/VMCR East/IMG-2a1401261c796cd9856d09246f1660f9-V.jpg');
+    background-image: url('assets/img/VMCR East/IMG-2a1401261c796cd9856d09246f1660f9-V.webp');
 }
 
 .rally-panel-bg-img-central {
-    background-image: url('assets/img/VMCR Central/IMG-29cab063a126049ab4ba34e2dc7a69d4-V.jpg');
+    background-image: url('assets/img/VMCR Central/IMG-29cab063a126049ab4ba34e2dc7a69d4-V.webp');
 }
 
 .rally-panel-bg-img-west {
-    background-image: url('assets/img/VMCR West/551816840_1305324144473308_3849665915348729031_n.jpg');
+    background-image: url('assets/img/VMCR West/551816840_1305324144473308_3849665915348729031_n.webp');
 }
 
 .shop-card-img {
@@ -861,102 +866,168 @@
     transition: left 1s cubic-bezier(0.77, 0, 0.175, 1), background-image 1s cubic-bezier(0.77, 0, 0.175, 1);
 }
 
-/* About Us section styles */
-.about-text {
-    color: #838384;
-    font-size: 1rem;
-    line-height: 1.7;
-    font-weight: 400;
-}
-
-.about-img {
-    border-radius: 4px !important;
-}
-
-/* Club Leaders section styles */
-.club-profile-img {
-    border-radius: 0 !important;
-    aspect-ratio: 1/1;
-    object-fit: cover;
-}
-
-.leader-card {
-    background: linear-gradient(135deg, #f8f9fa 60%, #b9b165 100%);
-    box-shadow: 0 4px 32px rgba(185, 177, 101, 0.15);
-    border-radius: 0 !important;
-    border: none;
-    transition: box-shadow 0.3s;
-}
-
-.leader-card:hover {
-    box-shadow: 0 8px 40px rgba(185, 177, 101, 0.25);
-}
-
-.leader-img {
-    width: 90px;
-    height: 90px;
-    object-fit: cover;
-    border-radius: 0 !important;
-    border: 3px solid #b9b165;
-    background: #fff;
-    box-shadow: 0 2px 12px rgba(185, 177, 101, 0.10);
-}
-
-.leader-bio {
-    color: #4a4a3a;
-    font-size: 1rem;
-    margin-top: 0.5rem;
-    margin-bottom: 0;
-}
-
-/* Timeline section styles */
-.timeline {
-    position: relative;
-    margin-left: 2rem;
-    padding-left: 2rem;
-    border-left: 4px solid #b9b165;
-}
-
-.timeline-item {
-    position: relative;
-    margin-bottom: 2.5rem;
-}
-
-.timeline-year {
-    font-size: 1.2rem;
-    font-weight: bold;
-    color: #b9b165;
-    margin-bottom: 0.5rem;
-}
-
-.timeline-content {
-    background: #f8f9fa;
-    border-radius: 0 !important;
-    padding: 1rem 1.5rem;
-    box-shadow: 0 2px 12px rgba(185, 177, 101, 0.08);
-    color: #4a4a3a;
-}
-
-/* Timeline horizontal row, no wrap, no playful transforms */
-.timeline-horizontal {
+/* Catalog Hero Section Styles */
+.catalog-hero {
+    min-height: 100vh;
+    height: 100vh;
+    background: linear-gradient(90deg, rgba(185,177,101,0.18), rgba(0,0,0,0.45)), url('assets/hero/hero-image-1.webp') center center/cover no-repeat;
     display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    gap: 1.5rem;
+    align-items: center;
     justify-content: center;
-    align-items: stretch;
+    margin-bottom: 0;
+    position: relative;
+}
+.catalog-hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.35);
+    z-index: 1;
+}
+.catalog-title {
+    font-size: 2.5rem;
+    text-shadow: 0 2px 16px #1f1f1c;
+    position: relative;
+    z-index: 2;
+}
+.catalog-coming {
+    font-size: 2rem;
+    text-shadow: 0 2px 16px #1f1f1c;
+    position: relative;
+    z-index: 2;
+}
+.catalog-desc {
+    font-size: 1.15rem;
+    position: relative;
+    z-index: 2;
+}
+
+/* Remove inline styles and add classes for all previously inline-styled elements */
+.nav-lang-btn {
+    padding: 0 2px;
+    background: none;
+    border: none;
+}
+
+.rally-panel-header {
+    position: relative;
+    width: 100%;
+}
+
+.rally-panel-svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.rally-panel-content-row {
+    position: relative;
+    z-index: 2;
+}
+
+.rally-panel-box {
+    border-left: 6px solid #b9b165;
+}
+
+.rally-title {
+    font-size: 1.5rem;
+}
+
+.rally-desc {
+    font-size: 1.13rem;
+    line-height: 1.7;
+}
+
+.shop-catalog-hover {
+    gap: 8px;
+}
+
+.event-card-date {
+    font-size: 1.08rem;
+}
+
+.event-card-badge {
+    background: none;
+}
+
+.timeline-card {
+    min-width: 230px;
+    max-width: 250px;
+    border-left: 8px solid #b9b165;
     position: relative;
 }
 
-.timeline-horizontal::-webkit-scrollbar {
-    height: 8px;
+.timeline-pin {
+    color: #b9b165;
 }
 
-.timeline-horizontal::-webkit-scrollbar-thumb {
-    background: #b9b165;
+.modal-dialog-custom {
+    max-width: 600px;
+    width: 95%;
+}
+
+.modal-content-custom {
     border-radius: 4px;
 }
 
-.timeline-horizontal::-webkit-scrollbar-track {
-    background: #eaeae3;
+.modal-header-custom {
+    border-bottom: none;
+    border-radius: 4px 4px 0 0;
 }
+
+.modal-title-custom {
+    margin-bottom: 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.modal-role-custom {
+    font-size: 1.08rem;
+    font-weight: 600;
+    color: #b9b165;
+    letter-spacing: 0.5px;
+}
+
+.modal-img-custom {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 2px 16px rgba(185,177,101,0.13);
+    border: 3px solid #fff;
+    margin-top: 0.7rem;
+}
+
+.btn-close-custom {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+}
+
+.modal-body-custom {
+    padding-top: 0;
+}
+
+/* Timeline section active highlight */
+.timeline-title.active {
+    color: #b9b165 !important;
+    font-weight: bold !important;
+    text-shadow: 0 2px 16px #b9b16544;
+    transition: color 0.2s, text-shadow 0.2s;
+}
+
+.footer-phone:hover {
+                            color: #b9b165 !important;
+                            text-decoration:underline;
+                        }
+                        .footer-social:hover i {
+                            color: #b9b165 !important;
+                            transition: color 0.2s;
+                        }

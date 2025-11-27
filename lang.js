@@ -1,5 +1,6 @@
 const translations = {
     mk: {
+        footer_email_label: "Меил:",
     contact_name_velimir: "Велимир Смилевски",
     contact_name_marko: "Марко Божиновски",
     footer_contact: "Контактирај не",
@@ -103,9 +104,13 @@ const translations = {
         events_desc: "Погледнете ги планираните активности и рели настани за 2026 година според програмата на ВМ Класик.",
         events_desc_1: "Погледнете ги планираните активности и рели настани за 2026 година според програмата на ВМ Класик.",
         events_desc_2: "Погледнете ги планираните активности и рели настани за 2026 година според програмата на ВМ Класик.",
+        catalog_title: "Продавница",
+        catalog_coming: "Наскоро достапно...",
+        catalog_desc: "Нашиот онлајн каталог на клуб артикли ќе биде достапен наскоро!",
         // ...може да се додадат и за сите event/timeline секции...
     },
     en: {
+        footer_email_label: "Email:",
         contact_name_velimir: "Velimir Smilevski",
         contact_name_marko: "Marko Bozhinovski",
             footer_contact: "Contact Us",
@@ -224,6 +229,9 @@ const translations = {
         events_desc: "See the planned activities and rally events for 2026 according to the VM Classic program.",
         events_desc_1: "See the planned activities and rally events for 2026 according to the VM Classic program.",
         events_desc_2: "See the planned activities and rally events for 2026 according to the VM Classic program.",
+        catalog_title: "Shop",
+        catalog_coming: "Coming Soon...",
+        catalog_desc: "Our online club item catalog will be available soon!",
         // ...add more for all event/timeline sections as needed...
     }
 };
@@ -232,6 +240,9 @@ function setLanguage(lang) {
                             // Footer translations
                             if (document.getElementById('footer-club')) {
                                 document.getElementById('footer-club').textContent = translations[lang].footer_club;
+                            }
+                            if (document.getElementById('footer-email-label')) {
+                                document.getElementById('footer-email-label').textContent = translations[lang].footer_email_label;
                             }
                             if (document.getElementById('footer-location')) {
                                 document.getElementById('footer-location').textContent = translations[lang].footer_location;
@@ -568,6 +579,16 @@ function setLanguage(lang) {
     }
     if (document.getElementById('bio-velimir')) {
         document.getElementById('bio-velimir').textContent = translations[lang].bio_velimir;
+    }
+    // Catalog hero text
+    if (document.getElementById('catalog-title')) {
+        document.getElementById('catalog-title').textContent = translations[lang].catalog_title;
+    }
+    if (document.getElementById('catalog-coming')) {
+        document.getElementById('catalog-coming').textContent = translations[lang].catalog_coming;
+    }
+    if (document.getElementById('catalog-desc')) {
+        document.getElementById('catalog-desc').textContent = translations[lang].catalog_desc;
     }
     // ...додадете повеќе за сите event/timeline секции по потреба...
 }
