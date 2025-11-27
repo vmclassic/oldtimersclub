@@ -1031,3 +1031,19 @@
                             color: #b9b165 !important;
                             transition: color 0.2s;
                         }
+
+@media (max-width: 767.98px) {
+  .timeline-horizontal {
+    flex-direction: column !important;
+    gap: 1.2rem !important;
+    align-items: stretch !important;
+  }
+  .timeline-card {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}
