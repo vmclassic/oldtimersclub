@@ -1,11 +1,16 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="mk">
 
 <head>
     <meta charset="UTF-8">
     <link rel="icon" type="image/png" href="assets/logo/vm-logo.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Галерија – Рели Исток</title>
+    
+    <!-- SEO Meta Tags -->
+    <title>Рели Исток 2024 - Галерија | ВМ Класик Клуб</title>
+    <meta name="description" content="Погледнете ги моментите од првото ВМ Класик рели во источна Македонија 2024. Фотогалерија од TSD класик рели настанот со историски возила.">
+    <meta name="keywords" content="рели исток, ВМ Класик рели, TSD competition, источна Македонија, класични возила, олдтајмер рели, vintage rally Macedonia">
+    
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="main.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
@@ -23,33 +28,34 @@
 
         .gallery-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 1.5rem;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
         }
 
         .gallery-img-card {
             background: #fff;
-            border-radius: 8px;
-            box-shadow: 0 4px 24px rgba(185, 177, 101, 0.10);
+            border-radius: 4px;
+            box-shadow: 0 4px 20px rgba(185, 177, 101, 0.12);
             overflow: hidden;
-            transition: transform 0.3s, box-shadow 0.3s;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
         }
 
         .gallery-img-card:hover {
-            transform: scale(1.04) translateY(-6px);
-            box-shadow: 0 8px 32px rgba(185, 177, 101, 0.18);
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(185, 177, 101, 0.25);
         }
 
         .gallery-img {
             width: 100%;
-            height: 220px;
+            height: 280px;
             object-fit: cover;
             display: block;
-            transition: filter 0.3s;
+            transition: transform 0.5s ease;
         }
 
         .gallery-img-card:hover .gallery-img {
-            filter: brightness(0.92) saturate(1.15);
+            transform: scale(1.08);
         }
 
         .gallery-footer {
@@ -66,7 +72,7 @@
         class="navbar navbar-expand-lg navbar-dark shadow-none border-0 position-absolute w-100 top-0 start-0 nav-hero">
         <div class="container nav-container">
             <a class="navbar-brand d-flex align-items-center me-auto" href="index.html">
-                <img src="assets/logo/vm-logo.png" alt="Лого на мотоклуб" width="65" height="65" loading="lazy"
+                <img src="assets/logo/vm-logo.png" alt="Лого на клуб" width="65" height="65" loading="lazy"
                     class="d-inline-block align-text-top rounded-circle nav-logo">
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
@@ -107,7 +113,7 @@
     <!-- Hero Section (single image, same style as index.html) -->
     <section id="hero-section" class="position-relative w-100 overflow-hidden hero-section" style="height:420px;">
         <div id="hero-bg" class="position-absolute top-0 start-0 w-100 h-100 hero-bg"
-            style="background-image:url('assets/img/VMCR East/IMG-288d8ff0b5719cdf55717e9aa08ce15f-V.webp');background-size:cover;background-position:left center;filter:brightness(0.55);">
+            style="background-image:url('assets/img/VMCR East/Image-1.jpg');background-size:cover;background-position:left center;filter:brightness(0.55);">
         </div>
         <div class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center hero-content">
             <div class="container ps-0 hero-content-container">
@@ -126,74 +132,88 @@
 
         <div class="gallery-grid">
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-288d8ff0b5719cdf55717e9aa08ce15f-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-2a1401261c796cd9856d09246f1660f9-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-579ef135b5bd49b33eb9dc2369cdb8ac-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-587b094ce1df1b9a0c1cb53697bf56cc-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-62789b61122d2fbbfb064e45cc4457bb-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
-            <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-74a24e1e9831af36ce4b24032ea1ca44-V (1).webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
-            <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-74a24e1e9831af36ce4b24032ea1ca44-V (2).webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
+            <div class="gallery-img-card"><img src="assets/img/VMCR East/Image-1.jpg"
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-74a24e1e9831af36ce4b24032ea1ca44-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-8459985ca319c5e63d3efa7946da174d-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-87f0521c8999f0e2b1b815981dbaf1d4-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-95e6dd5154771097322fc38904941367-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-a0edfbc977cb5c6a544059c3d6321d10-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-b0b1f23fcdbf3863742f76c4ca98aaeb-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-b962c673da2a139661b930f5c1e45739-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-bc7214996c508388ae1e91b8bea039cd-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-c7126bd67b5d542728fe762bf44bde22-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-c7fb1d28e99740694a08925754d70c05-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-c8be8ea3be03b2dd1260daf759da2ad3-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-caa76e41e2c60ad667b0cb733101cd3f-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-ce763ff1ea604fa393e894043da5ef81-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-dadfec39938e20bbf3eecd62eb8b7dee-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-e23bda565469b9192e146eb86075d8dc-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-e9d755f8210088978d2c0a01def25df4-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
             <div class="gallery-img-card"><img src="assets/img/VMCR East/IMG-f045b2c845a91ac7fdca17ac4acc40d4-V.webp"
-                    class="gallery-img" alt="Рели Исток" loading="lazy" onclick="openModal(this)"></div>
+                    class="gallery-img" alt="ВМ Класик Рели Исток 2024 - Класични возила и олдтајмер автомобили" loading="lazy" onclick="openModal(this)"></div>
         </div>
     </div>
 
     <!-- Modal for image preview -->
-    <div id="imgModal" class="modal fade" tabindex="-1">
-        <div class="modal-dialog modal-dialog-centered modal-lg">
-            <div class="modal-content" style="background:transparent;border-radius:4px;box-shadow:none;">
-                <div class="modal-header border-0" style="padding-bottom:0;background:transparent;">
-                    <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="modal"
-                        aria-label="Close"></button>
-                </div>
-                <div class="modal-body p-0 d-flex justify-content-center align-items-center position-relative"
-                    style="min-height:400px;padding:0;background:transparent;">
+    <div id="imgModal" class="modal fade" tabindex="-1" data-bs-backdrop="true" data-bs-keyboard="true">
+        <div class="modal-dialog modal-fullscreen m-0">
+            <div class="modal-content" style="background: rgba(0, 0, 0, 0.95); border: none;">
+                <!-- Close button -->
+                <button type="button" class="btn-close position-absolute" data-bs-dismiss="modal"
+                    aria-label="Close" style="top: 20px; right: 20px; z-index: 1060; background: white; opacity: 1; width: 40px; height: 40px; border-radius: 50%; box-shadow: 0 4px 12px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center;">
+                    <i class="bi bi-x-lg" style="color: #333; font-size: 1.2rem;"></i>
+                </button>
+                
+                <div class="modal-body p-0 d-flex justify-content-center align-items-center position-relative" style="height: 100vh;">
+                    <!-- Main Image -->
                     <img id="modalImg" src="" alt="Preview" loading="lazy"
-                        style="max-width:100%;max-height:80vh;border-radius:4px;box-shadow:0 4px 32px rgba(185,177,101,0.18);">
+                        style="max-width: 90%; max-height: 90vh; object-fit: contain; box-shadow: 0 8px 40px rgba(0,0,0,0.6);">
+                    
+                    <!-- Navigation Buttons -->
                     <button id="modalPrev" type="button" class="btn position-absolute"
-                        style="left:-18px;top:50%;transform:translateY(-50%);z-index:2;font-size:2.4rem;border:none;outline:none;opacity:0.95;background:none;padding:0;"
-                        aria-label="Претходна"><i class="bi bi-chevron-left" style="color:#fff;"></i></button>
+                        style="left: 20px; top: 50%; transform: translateY(-50%); z-index: 1055; width: 60px; height: 60px; border-radius: 50%; background: rgba(255,255,255,0.9); border: none; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; box-shadow: 0 4px 12px rgba(0,0,0,0.3);"
+                        onmouseover="this.style.background='rgba(255,255,255,1)'; this.style.transform='translateY(-50%) scale(1.1)';"
+                        onmouseout="this.style.background='rgba(255,255,255,0.9)'; this.style.transform='translateY(-50%) scale(1)';"
+                        aria-label="Претходна">
+                        <i class="bi bi-chevron-left" style="color: #333; font-size: 1.8rem; font-weight: bold;"></i>
+                    </button>
+                    
                     <button id="modalNext" type="button" class="btn position-absolute"
-                        style="right:-18px;top:50%;transform:translateY(-50%);z-index:2;font-size:2.4rem;border:none;outline:none;opacity:0.95;background:none;padding:0;"
-                        aria-label="Следна"><i class="bi bi-chevron-right" style="color:#fff;"></i></button>
+                        style="right: 20px; top: 50%; transform: translateY(-50%); z-index: 1055; width: 60px; height: 60px; border-radius: 50%; background: rgba(255,255,255,0.9); border: none; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; box-shadow: 0 4px 12px rgba(0,0,0,0.3);"
+                        onmouseover="this.style.background='rgba(255,255,255,1)'; this.style.transform='translateY(-50%) scale(1.1)';"
+                        onmouseout="this.style.background='rgba(255,255,255,0.9)'; this.style.transform='translateY(-50%) scale(1)';"
+                        aria-label="Следна">
+                        <i class="bi bi-chevron-right" style="color: #333; font-size: 1.8rem; font-weight: bold;"></i>
+                    </button>
+                    
+                    <!-- Image Counter -->
+                    <div id="imgCounter" class="position-absolute" style="bottom: 30px; left: 50%; transform: translateX(-50%); z-index: 1055; background: rgba(255,255,255,0.9); padding: 8px 20px; border-radius: 20px; font-weight: 600; color: #333; box-shadow: 0 4px 12px rgba(0,0,0,0.3);"></div>
                 </div>
             </div>
         </div>
@@ -208,9 +228,9 @@
                         class="col-md-3 text-start text-md-start mb-3 mb-md-0 d-flex flex-column flex-md-row align-items-center align-items-md-start gap-3">
                         <div
                             class="d-flex flex-column align-items-center align-items-md-start justify-content-start w-100">
-                            <img src="assets/logo/vm-logo.png" alt="Лого на мотоклуб" width="90" height="90" loading="lazy"
+                            <img src="assets/logo/vm-logo.png" alt="Лого на клуб" width="90" height="90" loading="lazy"
                                 class="rounded-circle shadow-sm mb-2 logo-footer">
-                            <span id="footer-club" class="fw-bold club-footer">ВМ Класик Мотоклуб</span>
+                            <span id="footer-club" class="fw-bold club-footer">ВМ Класик Клуб</span>
                             <span id="footer-location" class="location-footer">Скопје, Македонија</span>
                         </div>
                     </div>
@@ -266,7 +286,7 @@
             <hr class="border-light my-3">
             <div class="row">
                 <div class="col text-center">
-                    <small id="footer-copyright" class="text-secondary">&copy; 2025 ВМ Класик Мотоклуб. Сите права се
+                    <small id="footer-copyright" class="text-secondary">&copy; 2025 ВМ Класик Клуб. Сите права се
                         задржани.</small>
                 </div>
             </div>
@@ -292,10 +312,12 @@
             const modalImg = document.getElementById('modalImg');
             const modalPrev = document.getElementById('modalPrev');
             const modalNext = document.getElementById('modalNext');
+            const imgCounter = document.getElementById('imgCounter');
 
             function showModalImg(idx) {
                 currentImgIdx = idx;
                 modalImg.src = galleryImages[idx].src;
+                imgCounter.textContent = `${idx + 1} / ${galleryImages.length}`;
             }
 
             window.openModal = function (img) {
