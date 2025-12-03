@@ -5,12 +5,12 @@ const translations = {
     contact_name_marko: "Марко Божиновски",
     footer_contact: "Контактирај не",
     footer_social: "Социјални медиуми",
-        footer_club: "ВМ Класик Мотоклуб",
+        footer_club: "ВМ Класик Олдтајмер клуб",
         footer_location: "Скопје, Македонија",
         footer_facebook: "Facebook",
         footer_instagram: "Instagram",
         footer_email: "Е-пошта",
-        footer_copyright: "&copy; 2025 ВМ Класик Мотоклуб. Сите права се задржани.",
+        footer_copyright: "&copy; 2025 ВМ Класик Олдтајмер клуб. Сите права се задржани.",
                     badge_international_tsd_1: "Меѓународен TSD Competition",
                     badge_international_tsd_2: "Меѓународен TSD Competition",
                     badge_slalom: "Авто-Слалом",
@@ -48,7 +48,7 @@ const translations = {
         events: "Настани",
         timeline: "Историја",
         contact: "Контакт",
-        welcome: "Добредојдовте во Мотоклуб",
+        welcome: "Добредојдовте во Олдтајмер клуб",
         gallery: "Галерија",
         copyright: "Сите права се задржани.",
         hero_heading: "ВМ Класик – Страст, Пријателство и Историја на тркала",
@@ -115,12 +115,12 @@ const translations = {
         contact_name_marko: "Marko Bozhinovski",
             footer_contact: "Contact Us",
             footer_social: "Social Media",
-        footer_club: "VM Classic Moto Club",
+        footer_club: "VM Classic Oldtimer Club",
         footer_location: "Skopje, Macedonia",
         footer_facebook: "Facebook",
         footer_instagram: "Instagram",
         footer_email: "Email",
-        footer_copyright: "&copy; 2025 VM Classic Moto Club. All rights reserved.",
+        footer_copyright: "&copy; 2025 VM Classic Oldtimer Club. All rights reserved.",
                     badge_international_tsd_1: "International TSD Competition",
                     badge_international_tsd_2: "International TSD Competition",
                     badge_slalom: "Auto-Slalom",
@@ -173,7 +173,7 @@ const translations = {
         events: "Events",
         timeline: "History",
         contact: "Contact",
-        welcome: "Welcome to Moto Club",
+        welcome: "Welcome to Oldtimer Club",
         gallery: "Gallery",
         copyright: "All rights reserved.",
         hero_heading: "VM Classic – Passion, Friendship and History on Wheels",
@@ -427,7 +427,7 @@ function setLanguage(lang) {
         document.getElementById('gallery-title').textContent = translations[lang].gallery;
     }
     if (document.getElementById('copyright')) {
-        document.getElementById('copyright').textContent = `© 2025 Moto Club. ${translations[lang].copyright}`;
+        document.getElementById('copyright').textContent = `© 2025 Oldtimer Club. ${translations[lang].copyright}`;
     }
     // Gallery links
     if (document.getElementById('gallery-link-east')) {
