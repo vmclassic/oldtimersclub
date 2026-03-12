@@ -105,18 +105,58 @@
         </div>
     </nav>
 
-    <!-- Hero Section with 3 background images slider -->
+    <!-- Hero Slider -->
     <section id="hero-section" class="position-relative w-100 overflow-hidden hero-section">
-        <div id="hero-bg" class="position-absolute top-0 start-0 w-100 h-100 hero-bg"></div>
-        <div class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center hero-content">
-            <div class="container ps-0 hero-content-container">
-                <div class="d-flex align-items-center hero-content-flex mt-3 mt-md-0">
-                    <h1 id="hero-heading"
-                        class="fw-bold text-light mb-4 text-start position-relative hero-heading mt-5 mt-md-0">Ð’Ðœ
-                        ÐšÐ»Ð°ÑÐ¸Ðº â€“ Ð¡Ñ‚Ñ€Ð°ÑÑ‚, ÐŸÑ€Ð¸Ñ˜Ð°Ñ‚ÐµÐ»ÑÑ‚Ð²Ð¾ Ð¸ Ð˜ÑÑ‚Ð¾Ñ€Ð¸Ñ˜Ð° Ð½Ð° Ñ‚Ñ€ÐºÐ°Ð»Ð°</h1>
+        <div class="hero-slider" id="hero-slider">
+            <article class="hero-slide is-active" data-hero-image="assets/hero/vm-classic-rally-04.jpg" aria-hidden="false">
+                <div class="container ps-0 hero-content-container">
+                    <div class="d-flex align-items-center hero-content-flex mt-3 mt-md-0">
+                        <h1 id="hero-heading"
+                            class="fw-bold text-light mb-4 mt-5 text-start position-relative hero-heading mt-5 mt-md-0">Ð’Ðœ ÐšÐ»Ð°ÑÐ¸Ðº â€“ Ð¡Ñ‚Ñ€Ð°ÑÑ‚, ÐŸÑ€Ð¸Ñ˜Ð°Ñ‚ÐµÐ»ÑÑ‚Ð²Ð¾ Ð¸ Ð˜ÑÑ‚Ð¾Ñ€Ð¸Ñ˜Ð° Ð½Ð° Ñ‚Ñ€ÐºÐ°Ð»Ð°</h1>
+                    </div>
+                    <div class="mt-2">
+                        <div class="d-flex flex-wrap gap-2">
+                            <a id="hero-main-btn-apply" href="assets/word/Centralno%20Reli%20Пријава%202026_2c320a81-efea-4e73-b786-f2bcb8b68504.doc"
+                                download class="btn btn-warning btn-lg fw-semibold px-4 py-2">
+                                Преземи пријава
+                            </a>
+                            <a id="hero-main-btn-program" href="assets/word/Centralno%20Reli%20Programa_18da8caf-da8c-4274-bc47-082223182564.doc"
+                                download class="btn btn-outline-light btn-lg fw-semibold px-4 py-2">
+                                Преземи програма
+                            </a>
+                        </div>
+                    </div>
                 </div>
-            </div>
+            </article>
+
+            <article class="hero-slide" data-hero-image="assets/hero/hero-image-2.webp" aria-hidden="true">
+                <div class="container ps-0 hero-content-container">
+                    <div class="d-flex align-items-center hero-content-flex mt-3 mt-md-0">
+                        <h2 id="hero-balkan-heading" class="fw-bold text-light mb-3 text-start position-relative hero-heading mt-5 mt-md-0">VMCR Balkans 2026</h2>
+                    </div>
+                    <p id="hero-balkan-text" class="text-light hero-slide-text">Пријави се за VMCR Balkans и преземи ја апликацијата подолу.</p>
+                    <div class="mt-2">
+                        <div class="d-flex flex-wrap gap-2">
+                            <a id="hero-balkan-btn-mk" href="assets/word/VMCR%20Balkans-Prijava.docx" download class="btn btn-warning btn-lg fw-semibold px-4 py-2">
+                                Преземи VMCR Balkans (MK)
+                            </a>
+                            <a id="hero-balkan-btn-en" href="assets/word/VMCR%20Balkans-Prijava%20ENG.docx" download class="btn btn-outline-light btn-lg fw-semibold px-4 py-2">
+                                Download VMCR Balkans (EN)
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </article>
         </div>
+
+        <!-- <button class="hero-control hero-control-prev" id="hero-prev" type="button" aria-label="Previous slide">
+            <i class="bi bi-chevron-left"></i>
+        </button>
+        <button class="hero-control hero-control-next" id="hero-next" type="button" aria-label="Next slide">
+            <i class="bi bi-chevron-right"></i>
+        </button> -->
+
+        <div class="hero-dots" id="hero-dots" aria-label="Hero slide navigation"></div>
     </section>
 
     <!-- About Us Section -->
@@ -311,8 +351,10 @@
                         </div>
                         <h5 id="event-title-central" class="fw-bold mb-2">VM Classic Rally Ð¦ÐµÐ½Ñ‚Ñ€Ð°Ð»Ð½Ð° ÐœÐ°ÐºÐµÐ´Ð¾Ð½Ð¸Ñ˜Ð°</h5>
                         <span class="badge text-warning mb-2" style="background:none;">TSD Competition</span>
-                        <p id="event-desc-central" class="mb-0 text-secondary">Ð”Ð²Ð¾Ð´Ð½ÐµÐ²ÐµÐ½ Ñ€ÐµÐ»Ð¸ Ð½Ð°ÑÑ‚Ð°Ð½ Ð½Ð° Ñ‚ÐµÑ€Ð¸Ñ‚Ð¾Ñ€Ð¸Ñ˜Ð° Ð½Ð°
+                        <p id="event-desc-central" class="mb-3 text-secondary">Ð”Ð²Ð¾Ð´Ð½ÐµÐ²ÐµÐ½ Ñ€ÐµÐ»Ð¸ Ð½Ð°ÑÑ‚Ð°Ð½ Ð½Ð° Ñ‚ÐµÑ€Ð¸Ñ‚Ð¾Ñ€Ð¸Ñ˜Ð° Ð½Ð°
                             Ð¦ÐµÐ½Ñ‚Ñ€Ð°Ð»Ð½Ð° ÐœÐ°ÐºÐµÐ´Ð¾Ð½Ð¸Ñ˜Ð°.</p>
+                        <a id="event-btn-central-apply" href="assets/word/Centralno%20Reli%20Пријава%202026_2c320a81-efea-4e73-b786-f2bcb8b68504.doc" download
+                            class="btn btn-warning btn-sm fw-semibold">Преземи пријава</a>
                     </div>
                     <!-- Event Card 3 -->
                     <div
@@ -374,8 +416,14 @@
                         <span id="badge-international-tsd" class="badge text-success mb-2"
                             style="background:none;">ÐœÐµÑ“ÑƒÐ½Ð°Ñ€Ð¾Ð´ÐµÐ½ TSD Competition</span>
 
-                        <p id="event-desc-balkan" class="mb-0 text-secondary">Ð§ÐµÑ‚Ð¸Ñ€Ð¸Ð´Ð½ÐµÐ²ÐµÐ½ Ñ€ÐµÐ»Ð¸ Ð½Ð¸Ð· ÐœÐ°ÐºÐµÐ´Ð¾Ð½Ð¸Ñ˜Ð°, Ð¡Ñ€Ð±Ð¸Ñ˜Ð°,
+                        <p id="event-desc-balkan" class="mb-3 text-secondary">Ð§ÐµÑ‚Ð¸Ñ€Ð¸Ð´Ð½ÐµÐ²ÐµÐ½ Ñ€ÐµÐ»Ð¸ Ð½Ð¸Ð· ÐœÐ°ÐºÐµÐ´Ð¾Ð½Ð¸Ñ˜Ð°, Ð¡Ñ€Ð±Ð¸Ñ˜Ð°,
                             Ð‘Ð¾ÑÐ½Ð°, Ð¦Ñ€Ð½Ð° Ð“Ð¾Ñ€Ð°, ÐÐ»Ð±Ð°Ð½Ð¸Ñ˜Ð°, ÐšÐ¾ÑÐ¾Ð²Ð¾ Ð¸ ÐœÐ°ÐºÐµÐ´Ð¾Ð½Ð¸Ñ˜Ð°.</p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a id="event-btn-balkans-mk" href="assets/word/VMCR%20Balkans-Prijava.docx" download
+                                class="btn btn-success btn-sm fw-semibold">Преземи пријава (MK)</a>
+                            <a id="event-btn-balkans-en" href="assets/word/VMCR%20Balkans-Prijava%20ENG.docx" download
+                                class="btn btn-outline-success btn-sm fw-semibold">Преземи пријава (EN)</a>
+                        </div>
                     </div>
                     <!-- Event Card 8 -->
                     <div
@@ -727,61 +775,73 @@
         window.addEventListener('resize', setActiveNav);
     </script>
     <script>
-        // Hero background slider
-        const heroImages = [
-            'assets/hero/hero-image-1.webp',
-            'assets/hero/hero-image-2.webp',
-            'assets/hero/hero-image-3.webp'
-        ];
-        let heroIndex = 0;
-        function setHeroBg(idx, direction = 'right') {
-            const el = document.getElementById('hero-bg');
-            // Create a new div for sliding effect
-            const newBg = document.createElement('div');
-            newBg.className = 'position-absolute top-0 start-0 w-100 h-100';
-            newBg.style.backgroundImage = `url('${heroImages[idx]}')`;
-            newBg.style.backgroundSize = 'cover';
-            newBg.style.backgroundPosition = 'center center';
-            newBg.style.filter = 'brightness(0.55)';
-            newBg.style.transition = 'none';
-            newBg.style.zIndex = '1';
-            newBg.style.left = direction === 'right' ? '-100%' : '100%';
-            newBg.style.top = '0';
-            newBg.style.height = '100%';
-            newBg.style.width = '100%';
-            newBg.style.pointerEvents = 'none';
+        (function initHeroSlider() {
+            const slider = document.getElementById('hero-slider');
+            if (!slider) return;
 
-            el.parentElement.insertBefore(newBg, el);
+            const slides = Array.from(slider.querySelectorAll('.hero-slide'));
+            const prevBtn = document.getElementById('hero-prev');
+            const nextBtn = document.getElementById('hero-next');
+            const dotsWrap = document.getElementById('hero-dots');
+            const autoPlayDelay = 7000;
+            let activeIndex = 0;
+            let autoPlayTimer;
 
-            setTimeout(() => {
-                newBg.style.transition = 'left 1s';
-                newBg.style.left = '0';
-            }, 10);
+            slides.forEach((slide) => {
+                const imagePath = slide.getAttribute('data-hero-image');
+                if (imagePath) {
+                    slide.style.setProperty('--hero-slide-bg', `url('${imagePath}')`);
+                }
+            });
 
-            setTimeout(() => {
-                el.style.backgroundImage = `url('${heroImages[idx]}')`;
-                el.style.backgroundSize = 'cover';
-                el.style.backgroundPosition = 'left center';
-                el.style.filter = 'brightness(0.55)';
-                el.style.transition = 'none';
-                newBg.remove();
-            }, 1010);
-        }
-        setHeroBg(heroIndex);
-        setInterval(() => {
-            heroIndex = (heroIndex + 1) % heroImages.length;
-            setHeroBg(heroIndex, 'right');
-        }, 4000);
+            slides.forEach((_, index) => {
+                const dot = document.createElement('button');
+                dot.type = 'button';
+                dot.className = 'hero-dot' + (index === 0 ? ' is-active' : '');
+                dot.setAttribute('aria-label', `Go to slide ${index + 1}`);
+                dot.addEventListener('click', () => goToSlide(index));
+                dotsWrap.appendChild(dot);
+            });
 
-        // Fixed header background on scroll
-        window.addEventListener('scroll', function () {
-            const nav = document.querySelector('.nav-hero');
-            if (window.scrollY > 10) {
-                nav.classList.add('scrolled');
-            } else {
-                nav.classList.remove('scrolled');
+            const dots = Array.from(dotsWrap.querySelectorAll('.hero-dot'));
+
+            function renderSlides() {
+                slides.forEach((slide, index) => {
+                    const isActive = index === activeIndex;
+                    slide.classList.toggle('is-active', isActive);
+                    slide.setAttribute('aria-hidden', isActive ? 'false' : 'true');
+                });
+
+                dots.forEach((dot, index) => {
+                    dot.classList.toggle('is-active', index === activeIndex);
+                });
             }
-        });
+
+            function goToSlide(index) {
+                activeIndex = (index + slides.length) % slides.length;
+                renderSlides();
+                restartAutoplay();
+            }
+
+            function nextSlide() {
+                activeIndex = (activeIndex + 1) % slides.length;
+                renderSlides();
+            }
+
+            function restartAutoplay() {
+                clearInterval(autoPlayTimer);
+                autoPlayTimer = setInterval(nextSlide, autoPlayDelay);
+            }
+
+            if (prevBtn) prevBtn.addEventListener('click', () => goToSlide(activeIndex - 1));
+            if (nextBtn) nextBtn.addEventListener('click', () => goToSlide(activeIndex + 1));
+
+            slider.addEventListener('mouseenter', () => clearInterval(autoPlayTimer));
+            slider.addEventListener('mouseleave', restartAutoplay);
+
+            renderSlides();
+            restartAutoplay();
+        })();
 
         // Highlight timeline title when in view
         function highlightTimelineTitle() {
@@ -799,8 +859,6 @@
         window.addEventListener('scroll', highlightTimelineTitle);
         window.addEventListener('DOMContentLoaded', highlightTimelineTitle);
         window.addEventListener('resize', highlightTimelineTitle);
-
-        // Removed duplicate timeline highlighting - now handled in setActiveNav
     </script>
 </body>
 

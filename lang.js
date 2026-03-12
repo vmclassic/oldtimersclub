@@ -5,12 +5,12 @@ const translations = {
     contact_name_marko: "Марко Божиновски",
     footer_contact: "Контактирај не",
     footer_social: "Социјални медиуми",
-        footer_club: "ВМ Класик Олдтајмер клуб",
+        footer_club: "ВМ Класик Мотоклуб",
         footer_location: "Скопје, Македонија",
         footer_facebook: "Facebook",
         footer_instagram: "Instagram",
         footer_email: "Е-пошта",
-        footer_copyright: "&copy; 2025 ВМ Класик Олдтајмер клуб. Сите права се задржани.",
+        footer_copyright: "&copy; 2025 ВМ Класик Мотоклуб. Сите права се задржани.",
                     badge_international_tsd_1: "Меѓународен TSD Competition",
                     badge_international_tsd_2: "Меѓународен TSD Competition",
                     badge_slalom: "Авто-Слалом",
@@ -25,6 +25,8 @@ const translations = {
             event_title_zastava: "Рели Застава – Крагуевац",
             event_title_exhibition: "10 Изложби на класични возила",
             event_title_slalom: "Авто-Слалом со историски возила",
+            event_title_balkans_mk: "VMCR Balkans - Пријава (MK)",
+            event_title_balkans_en: "VMCR Balkans - Пријава (EN)",
             timeline_title: "Историја на Клубот",
         shop_catalog_btn: "Види цел каталог",
         event_desc_central: "Дводневен рели настан на територија на Централна Македонија.",
@@ -36,6 +38,11 @@ const translations = {
         event_desc_zastava: "Дводневен рели настан во Крагуевац, Србија.",
         event_desc_exhibition: "Изложби на класични возила на различни локации низ Македонија (дата ќе биде дополнително објавена).",
         event_desc_slalom: "Авто-слалом на територија на град Скопје (дата ќе биде дополнително објавена).",
+        event_desc_balkans_mk: "Преземи ја пријавата за учество на VMCR Balkans (македонска верзија).",
+        event_desc_balkans_en: "Преземи ја пријавата за учество на VMCR Balkans (англиска верзија).",
+        event_btn_central_apply: "Преземи пријава",
+        event_btn_balkans_mk: "Преземи пријава (MK)",
+        event_btn_balkans_en: "Преземи пријава (EN)",
         timeline_2024_1: "Основан клубот од 10 ентузијасти. Член на национална и светска федерација (FIVA).",
         timeline_2024_2: "23 активни членови. Учествуваат на собири и FIVA Генерално собрание.",
         timeline_2025_1: "Три рели настани (TSD Competition) – дел од Државен шампионат.",
@@ -48,7 +55,7 @@ const translations = {
         events: "Настани",
         timeline: "Историја",
         contact: "Контакт",
-        welcome: "Добредојдовте во Олдтајмер клуб",
+        welcome: "Добредојдовте во Мотоклуб",
         gallery: "Галерија",
         copyright: "Сите права се задржани.",
         hero_heading: "ВМ Класик – Страст, Пријателство и Историја на тркала",
@@ -58,6 +65,12 @@ const translations = {
         hero_rally_text_2: "Погледнете ги моментите од третото ВМ Класик рели во западна Македонија.",
         hero_heading_4: "Галерија – Рели Централна Македонија 2024",
         hero_rally_text_3: "Погледнете ги моментите од второто ВМ Класик рели во централна Македонија.",
+        hero_balkan_heading: "VMCR Balkans 2026",
+        hero_balkan_text: "Пријави се за VMCR Balkans и преземи ја апликацијата подолу.",
+        hero_main_btn_apply: "Преземи пријава",
+        hero_main_btn_program: "Преземи програма",
+        hero_balkan_btn_mk: "Преземи VMCR Balkans (MK)",
+        hero_balkan_btn_en: "Преземи VMCR Balkans (EN)",
         about_title: "За Нас",
         about_text1: "Олдтајмер клубот ВМ Класик е основан во 2024 година од група од 10 ентузијасти љубители на класични возила. Клубот е член на Националната федерација за историски возила на Република Северна Македонија и на Светската федерација за историски возила (FIVA).",
         about_text2: "Денес, клубот брои 23 активни членови кои редовно учествуваат на сите настани организирани од клубот и Федерацијата. Во текот на 2024 година, нашите членови учествуваа на повеќе олдтајмер собири во земјата и регионот, како и на Генералното собрание на Светската федерација за историски возила (FIVA).",
@@ -115,12 +128,12 @@ const translations = {
         contact_name_marko: "Marko Bozhinovski",
             footer_contact: "Contact Us",
             footer_social: "Social Media",
-        footer_club: "VM Classic Oldtimer Club",
+        footer_club: "VM Classic Moto Club",
         footer_location: "Skopje, Macedonia",
         footer_facebook: "Facebook",
         footer_instagram: "Instagram",
         footer_email: "Email",
-        footer_copyright: "&copy; 2025 VM Classic Oldtimer Club. All rights reserved.",
+        footer_copyright: "&copy; 2025 VM Classic Moto Club. All rights reserved.",
                     badge_international_tsd_1: "International TSD Competition",
                     badge_international_tsd_2: "International TSD Competition",
                     badge_slalom: "Auto-Slalom",
@@ -135,6 +148,8 @@ const translations = {
             event_title_zastava: "Zastava Rally – Kragujevac",
             event_title_exhibition: "10 Classic Car Exhibitions",
             event_title_slalom: "Auto-Slalom with Historic Vehicles",
+            event_title_balkans_mk: "VMCR Balkans - Application (MK)",
+            event_title_balkans_en: "VMCR Balkans - Application (EN)",
             timeline_title: "Club History",
         shop_catalog_btn: "View Full Catalog",
         event_desc_central: "Two-day rally event in Central Macedonia.",
@@ -146,6 +161,11 @@ const translations = {
         event_desc_zastava: "Two-day rally event in Kragujevac, Serbia.",
         event_desc_exhibition: "Classic car exhibitions at various locations in Macedonia (date to be announced).",
         event_desc_slalom: "Auto-slalom in Skopje (date to be announced).",
+        event_desc_balkans_mk: "Download the VMCR Balkans participant application (Macedonian version).",
+        event_desc_balkans_en: "Download the VMCR Balkans participant application (English version).",
+        event_btn_central_apply: "Download application",
+        event_btn_balkans_mk: "Download application (MK)",
+        event_btn_balkans_en: "Download application (EN)",
         timeline_2024_1: "Club founded by 10 enthusiasts. Member of national and world federation (FIVA).",
         timeline_2024_2: "23 active members. Participate in gatherings and FIVA General Assembly.",
         timeline_2025_1: "Three rally events (TSD Competition) – part of the National Championship.",
@@ -173,7 +193,7 @@ const translations = {
         events: "Events",
         timeline: "History",
         contact: "Contact",
-        welcome: "Welcome to Oldtimer Club",
+        welcome: "Welcome to Moto Club",
         gallery: "Gallery",
         copyright: "All rights reserved.",
         hero_heading: "VM Classic – Passion, Friendship and History on Wheels",
@@ -183,6 +203,12 @@ const translations = {
         hero_rally_text_2: "Check out the highlights from the third VM Classic Rally in Western Macedonia.",
         hero_heading_4: "Gallery – Rally Central Macedonia 2024",
         hero_rally_text_3: "Check out the highlights from the second VM Classic Rally in Central Macedonia.",
+        hero_balkan_heading: "VMCR Balkans 2026",
+        hero_balkan_text: "Apply for VMCR Balkans and download the application below.",
+        hero_main_btn_apply: "Download application",
+        hero_main_btn_program: "Download program",
+        hero_balkan_btn_mk: "Download VMCR Balkans (MK)",
+        hero_balkan_btn_en: "Download VMCR Balkans (EN)",
         about_title: "About Us",
         about_text1: "VM Classic Oldtimer Club was founded in 2024 by a group of 10 enthusiasts and classic vehicle lovers. The club is a member of the National Federation for Historic Vehicles of North Macedonia and the World Federation for Historic Vehicles (FIVA).",
         about_text2: "Today, the club has 23 active members who regularly participate in all events organized by the club and the Federation. During 2024, our members attended several oldtimer gatherings in the country and the region, as well as the General Assembly of the World Federation for Historic Vehicles (FIVA).",
@@ -316,6 +342,12 @@ function setLanguage(lang) {
                 if (document.getElementById('event-title-slalom')) {
                     document.getElementById('event-title-slalom').textContent = translations[lang].event_title_slalom;
                 }
+                if (document.getElementById('event-title-balkans-mk')) {
+                    document.getElementById('event-title-balkans-mk').textContent = translations[lang].event_title_balkans_mk;
+                }
+                if (document.getElementById('event-title-balkans-en')) {
+                    document.getElementById('event-title-balkans-en').textContent = translations[lang].event_title_balkans_en;
+                }
                 // Timeline section title
                 if (document.getElementById('timeline-title')) {
                     document.getElementById('timeline-title').textContent = translations[lang].timeline_title;
@@ -351,6 +383,21 @@ function setLanguage(lang) {
             }
             if (document.getElementById('event-desc-slalom')) {
                 document.getElementById('event-desc-slalom').textContent = translations[lang].event_desc_slalom;
+            }
+            if (document.getElementById('event-desc-balkans-mk')) {
+                document.getElementById('event-desc-balkans-mk').textContent = translations[lang].event_desc_balkans_mk;
+            }
+            if (document.getElementById('event-desc-balkans-en')) {
+                document.getElementById('event-desc-balkans-en').textContent = translations[lang].event_desc_balkans_en;
+            }
+            if (document.getElementById('event-btn-central-apply')) {
+                document.getElementById('event-btn-central-apply').textContent = translations[lang].event_btn_central_apply;
+            }
+            if (document.getElementById('event-btn-balkans-mk')) {
+                document.getElementById('event-btn-balkans-mk').textContent = translations[lang].event_btn_balkans_mk;
+            }
+            if (document.getElementById('event-btn-balkans-en')) {
+                document.getElementById('event-btn-balkans-en').textContent = translations[lang].event_btn_balkans_en;
             }
             // Timeline cards
             if (document.getElementById('timeline-2024-1')) {
@@ -427,7 +474,7 @@ function setLanguage(lang) {
         document.getElementById('gallery-title').textContent = translations[lang].gallery;
     }
     if (document.getElementById('copyright')) {
-        document.getElementById('copyright').textContent = `© 2025 Oldtimer Club. ${translations[lang].copyright}`;
+        document.getElementById('copyright').textContent = `© 2025 Moto Club. ${translations[lang].copyright}`;
     }
     // Gallery links
     if (document.getElementById('gallery-link-east')) {
@@ -491,6 +538,24 @@ function setLanguage(lang) {
     }
     if (document.getElementById('hero-rally-text-3')) {
         document.getElementById('hero-rally-text-3').textContent = translations[lang].hero_rally_text_3;
+    }
+    if (document.getElementById('hero-balkan-heading')) {
+        document.getElementById('hero-balkan-heading').textContent = translations[lang].hero_balkan_heading;
+    }
+    if (document.getElementById('hero-balkan-text')) {
+        document.getElementById('hero-balkan-text').textContent = translations[lang].hero_balkan_text;
+    }
+    if (document.getElementById('hero-main-btn-apply')) {
+        document.getElementById('hero-main-btn-apply').textContent = translations[lang].hero_main_btn_apply;
+    }
+    if (document.getElementById('hero-main-btn-program')) {
+        document.getElementById('hero-main-btn-program').textContent = translations[lang].hero_main_btn_program;
+    }
+    if (document.getElementById('hero-balkan-btn-mk')) {
+        document.getElementById('hero-balkan-btn-mk').textContent = translations[lang].hero_balkan_btn_mk;
+    }
+    if (document.getElementById('hero-balkan-btn-en')) {
+        document.getElementById('hero-balkan-btn-en').textContent = translations[lang].hero_balkan_btn_en;
     }
 
     // About section translations
